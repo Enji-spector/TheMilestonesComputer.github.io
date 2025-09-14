@@ -1,0 +1,41 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f9;
+  color: #333;
+}
+header {
+  background: #4a90e2;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+header h1 {
+  margin: 0;
+}
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 10px;
+}
+.milestone {
+  background: white;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.milestone h2 {
+  margin: 0;
+  font-size: 1.2em;
+  cursor: pointer;
+  color: #4a90e2;
+}
+.details {
+  display: none;
+  margin-top: 10px;
+}
+.milestone.active .details {
+  display: block;
+}
